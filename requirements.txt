@@ -20,7 +20,7 @@ packaging==23.2
 pandas==2.1.2
 Pillow==13.0.0
 protobuf==5.29.6
-pyarrow==14.0.1
+pyarrow==26.0.1
 pydeck==0.8.1b0
 Pygments==2.20.0
 python-dateutil==2.8.2
